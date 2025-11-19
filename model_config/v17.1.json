@@ -1,0 +1,42 @@
+{
+    "_comment": "Optimized model config for smart snake",
+    "board_size": 10,
+    "frames": 2,
+    "max_time_limit": 998,
+    "supervised": 0,
+    "n_actions": 4,
+    "obstacles": 0,
+    "buffer_size": 100000,
+    "version": "v17.1",
+    "model": {
+        "Conv2D": {
+            "type": "Conv2D",
+            "filters": 16,
+            "kernel_size": [3, 3],
+            "activation": "relu",
+            "padding": "same"
+        },
+        "Conv2D_1": {
+            "type": "Conv2D",
+            "filters": 32,
+            "kernel_size": [3, 3],
+            "activation": "relu",
+            "padding": "same"
+        },
+        "Conv2D_2": {
+            "type": "Conv2D",
+            "filters": 64,
+            "kernel_size": [5, 5],
+            "activation": "relu",
+            "padding": "same"
+        },
+        "Flatten": {
+            "type": "Flatten"
+        },
+        "Dense_1": {
+            "type": "Dense",
+            "units": 128,
+            "activation": "relu"
+        }
+    }
+}
